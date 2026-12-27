@@ -1,1 +1,2 @@
 # odin-recipes
+this is my first project covering HTML basics. By the end of this project i will have solid understanding of how to clone a repository to my local machine and use HTML to link recipes pages ad images.
